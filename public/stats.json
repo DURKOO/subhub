@@ -1,48 +1,59 @@
 {
- "updated": "2026-11-28 08:06:10 UTC",
- "scraped": 11744,
- "parsed": 8339,
+ "updated": "2026-11-28 20:21:56 UTC",
+ "scraped": 11649,
+ "parsed": 8279,
  "protocols": {
-  "shadowsocks": 1999,
+  "shadowsocks": 2006,
   "shadowsocksr": 63,
-  "vmess": 4696,
-  "trojan": 678,
-  "hysteria2": 75,
-  "vless": 828
+  "vmess": 4699,
+  "trojan": 679,
+  "hysteria2": 86,
+  "vless": 746
  },
- "alive": 172,
+ "alive": 164,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 2409,
+ "exit_ip_fallback_dns": 2354,
  "unique_ip": true,
- "ip_duplicates_removed": 63,
+ "ip_duplicates_removed": 62,
  "latency_max": 1.5,
  "latency_dropped": 0,
- "subnet_duplicates_removed": 75,
+ "subnet_duplicates_removed": 66,
  "max_per_subnet": 2,
- "published": 172,
- "avg_latency": 0.148,
+ "published": 164,
+ "avg_latency": 0.116,
  "best": [
+  {
+   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 64ms",
+   "host": "169.40.42.163",
+   "port": 443,
+   "exit_ip": "162.120.69.88",
+   "ip_src": "echo",
+   "latency": 0.029,
+   "proto": "vless",
+   "engine": "xray",
+   "history_ok": 26
+  },
   {
    "name": "🆔capoit 🔒 VL-TCP- ❔ XX 65ms",
    "host": "169.40.42.89",
    "port": 443,
    "exit_ip": "185.195.57.175",
    "ip_src": "echo",
-   "latency": 0.031,
+   "latency": 0.034,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 74
+   "history_ok": 77
   },
   {
-   "name": "🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 64ms",
-   "host": "169.40.42.35",
+   "name": "🇬🇧[openproxylist.com] vless-GB",
+   "host": "130.12.242.106",
    "port": 443,
-   "exit_ip": "185.195.57.173",
+   "exit_ip": "185.236.8.132",
    "ip_src": "echo",
-   "latency": 0.033,
+   "latency": 0.093,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 28
+   "history_ok": 32
   },
   {
    "name": "vless-1855695735",
@@ -50,21 +61,10 @@
    "port": 443,
    "exit_ip": "185.95.231.156",
    "ip_src": "echo",
-   "latency": 0.03,
+   "latency": 0.011,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 131
-  },
-  {
-   "name": "🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 66ms",
-   "host": "169.40.42.163",
-   "port": 443,
-   "exit_ip": "162.120.69.88",
-   "ip_src": "echo",
-   "latency": 0.042,
-   "proto": "vless",
-   "engine": "xray",
-   "history_ok": 23
+   "history_ok": 134
   },
   {
    "name": "🇬🇧GB-82.38.31.162-0208",
@@ -72,32 +72,21 @@
    "port": 443,
    "exit_ip": "193.29.139.221",
    "ip_src": "echo",
-   "latency": 0.142,
+   "latency": 0.114,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 147
+   "history_ok": 150
   },
   {
    "name": "🇺🇸US-198.98.53.130-0264",
    "host": "198.98.53.130",
    "port": 443,
-   "exit_ip": "198.98.53.130",
+   "exit_ip": "193.29.139.202",
    "ip_src": "echo",
-   "latency": 0.047,
+   "latency": 0.028,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 146
-  },
-  {
-   "name": "🏳[openproxylist.com] vless-",
-   "host": "94.183.234.245",
-   "port": 443,
-   "exit_ip": "85.203.39.142",
-   "ip_src": "echo",
-   "latency": 0.132,
-   "proto": "vless",
-   "engine": "xray",
-   "history_ok": 61
+   "history_ok": 149
   },
   {
    "name": "西班牙+V2CROSS.COM",
@@ -105,10 +94,21 @@
    "port": 443,
    "exit_ip": "45.198.55.40",
    "ip_src": "echo",
-   "latency": 0.133,
+   "latency": 0.108,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 31
+   "history_ok": 34
+  },
+  {
+   "name": "🇱🇻[openproxylist.com] vless-LV",
+   "host": "94.183.234.245",
+   "port": 443,
+   "exit_ip": "85.203.39.142",
+   "ip_src": "echo",
+   "latency": 0.119,
+   "proto": "vless",
+   "engine": "xray",
+   "history_ok": 64
   },
   {
    "name": "爱沙尼亚+V2CROSS.COM",
@@ -116,21 +116,21 @@
    "port": 443,
    "exit_ip": "193.233.127.62",
    "ip_src": "echo",
-   "latency": 0.183,
+   "latency": 0.151,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 40
+   "history_ok": 43
   },
   {
-   "name": "🇬🇧GB-141.98.101.178-0270",
-   "host": "141.98.101.178",
+   "name": "英国+伦敦南岸大学",
+   "host": "136.148.83.71",
    "port": 443,
-   "exit_ip": "141.98.101.178",
+   "exit_ip": "5.59.205.131",
    "ip_src": "echo",
-   "latency": 0.122,
-   "proto": "shadowsocks",
+   "latency": 0.141,
+   "proto": "vless",
    "engine": "xray",
-   "history_ok": 85
+   "history_ok": 21
   }
  ]
 }
