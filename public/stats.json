@@ -1,48 +1,59 @@
 {
- "updated": "2026-12-05 08:04:59 UTC",
- "scraped": 11845,
- "parsed": 8405,
+ "updated": "2026-12-05 20:46:13 UTC",
+ "scraped": 11798,
+ "parsed": 8409,
  "protocols": {
-  "shadowsocks": 1970,
-  "vmess": 4890,
-  "trojan": 646,
+  "shadowsocks": 1965,
+  "vmess": 4907,
+  "trojan": 717,
   "shadowsocksr": 62,
-  "hysteria2": 74,
-  "vless": 763
+  "hysteria2": 68,
+  "vless": 690
  },
- "alive": 179,
+ "alive": 172,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 2339,
+ "exit_ip_fallback_dns": 2333,
  "unique_ip": true,
- "ip_duplicates_removed": 78,
+ "ip_duplicates_removed": 101,
  "latency_max": 1.5,
  "latency_dropped": 2,
  "subnet_duplicates_removed": 55,
  "max_per_subnet": 2,
- "published": 179,
- "avg_latency": 0.11,
+ "published": 172,
+ "avg_latency": 0.102,
  "best": [
   {
-   "name": "🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞",
+   "name": "🆔capoit 🔒 VL-TCP- ❔ XX 48ms",
    "host": "45.144.112.55",
    "port": 443,
    "exit_ip": "45.144.112.55",
    "ip_src": "echo",
-   "latency": 0.008,
+   "latency": 0.015,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 44
+   "history_ok": 47
   },
   {
-   "name": "🆔vpnbaz 🔒 VL-TCP- ❔ XX down",
+   "name": "🆔vpnbaz 🔒 VL-TCP- ❔ XX 122ms",
    "host": "31.56.18.99",
    "port": 443,
    "exit_ip": "31.56.18.99",
    "ip_src": "echo",
-   "latency": 0.096,
+   "latency": 0.097,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 30
+   "history_ok": 33
+  },
+  {
+   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 34ms",
+   "host": "67.209.184.133",
+   "port": 443,
+   "exit_ip": "67.209.184.133",
+   "ip_src": "echo",
+   "latency": 0.056,
+   "proto": "vless",
+   "engine": "xray",
+   "history_ok": 25
   },
   {
    "name": "🇪🇸ES-108.181.121.170-0237",
@@ -50,32 +61,21 @@
    "port": 443,
    "exit_ip": "108.181.70.23",
    "ip_src": "echo",
-   "latency": 0.125,
+   "latency": 0.113,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 45
+   "history_ok": 48
   },
   {
-   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 70ms",
-   "host": "179.254.94.184",
-   "port": 443,
-   "exit_ip": "179.254.94.184",
-   "ip_src": "echo",
-   "latency": 0.135,
-   "proto": "vless",
-   "engine": "xray",
-   "history_ok": 30
-  },
-  {
-   "name": "vless-1855695722",
+   "name": "vless-1855695735",
    "host": "185.95.231.156",
    "port": 443,
    "exit_ip": "185.95.231.156",
    "ip_src": "echo",
-   "latency": 0.007,
+   "latency": 0.013,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 158
+   "history_ok": 164
   },
   {
    "name": "🇬🇧GB-82.38.31.162-0255",
@@ -83,10 +83,10 @@
    "port": 443,
    "exit_ip": "193.29.139.221",
    "ip_src": "echo",
-   "latency": 0.125,
+   "latency": 0.102,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 177
+   "history_ok": 180
   },
   {
    "name": "🇩🇪[www.v2nodes.com] ss-DE-1622...",
@@ -94,21 +94,21 @@
    "port": 443,
    "exit_ip": "163.123.193.24",
    "ip_src": "echo",
-   "latency": 0.093,
+   "latency": 0.099,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 27
+   "history_ok": 30
   },
   {
-   "name": "🆔vpnbaz 🔒 VL-WS-N/A ❔ XX 91ms",
+   "name": "vpnbaz",
    "host": "fr-free.fastestrelay.com",
    "port": 443,
    "exit_ip": "167.17.70.66",
    "ip_src": "echo",
-   "latency": 0.096,
+   "latency": 0.106,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 27
+   "history_ok": 30
   },
   {
    "name": "🇺🇸US-198.98.53.130-0306",
@@ -116,21 +116,21 @@
    "port": 443,
    "exit_ip": "198.98.53.130",
    "ip_src": "echo",
-   "latency": 0.014,
+   "latency": 0.043,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 176
+   "history_ok": 179
   },
   {
-   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 85ms",
-   "host": "164.37.224.238",
+   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 134ms",
+   "host": "82.39.171.12",
    "port": 443,
-   "exit_ip": "9.247.54.48",
+   "exit_ip": "91.239.157.84",
    "ip_src": "echo",
-   "latency": 0.32,
+   "latency": 0.111,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 24
+   "history_ok": 23
   }
  ]
 }
