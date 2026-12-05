@@ -1,38 +1,37 @@
 {
- "updated": "2026-12-04 21:07:27 UTC",
- "scraped": 11710,
- "parsed": 8376,
+ "updated": "2026-12-05 08:04:59 UTC",
+ "scraped": 11845,
+ "parsed": 8405,
  "protocols": {
-  "shadowsocks": 1967,
-  "vmess": 4868,
-  "trojan": 647,
+  "shadowsocks": 1970,
+  "vmess": 4890,
+  "trojan": 646,
   "shadowsocksr": 62,
-  "hysteria2": 93,
-  "vless": 738,
-  "tuic": 1
+  "hysteria2": 74,
+  "vless": 763
  },
- "alive": 174,
+ "alive": 179,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 2354,
+ "exit_ip_fallback_dns": 2339,
  "unique_ip": true,
- "ip_duplicates_removed": 57,
+ "ip_duplicates_removed": 78,
  "latency_max": 1.5,
- "latency_dropped": 1,
+ "latency_dropped": 2,
  "subnet_duplicates_removed": 55,
  "max_per_subnet": 2,
- "published": 174,
- "avg_latency": 0.104,
+ "published": 179,
+ "avg_latency": 0.11,
  "best": [
   {
-   "name": "🆔capoit 🔒 VL-TCP- ❔ XX 7ms",
+   "name": "🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞",
    "host": "45.144.112.55",
    "port": 443,
    "exit_ip": "45.144.112.55",
    "ip_src": "echo",
-   "latency": 0.009,
+   "latency": 0.008,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 41
+   "history_ok": 44
   },
   {
    "name": "🆔vpnbaz 🔒 VL-TCP- ❔ XX down",
@@ -40,21 +39,10 @@
    "port": 443,
    "exit_ip": "31.56.18.99",
    "ip_src": "echo",
-   "latency": 0.095,
+   "latency": 0.096,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 27
-  },
-  {
-   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 70ms",
-   "host": "179.254.94.184",
-   "port": 443,
-   "exit_ip": "179.254.94.184",
-   "ip_src": "echo",
-   "latency": 0.067,
-   "proto": "vless",
-   "engine": "xray",
-   "history_ok": 27
+   "history_ok": 30
   },
   {
    "name": "🇪🇸ES-108.181.121.170-0237",
@@ -62,10 +50,21 @@
    "port": 443,
    "exit_ip": "108.181.70.23",
    "ip_src": "echo",
-   "latency": 0.139,
+   "latency": 0.125,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 42
+   "history_ok": 45
+  },
+  {
+   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 70ms",
+   "host": "179.254.94.184",
+   "port": 443,
+   "exit_ip": "179.254.94.184",
+   "ip_src": "echo",
+   "latency": 0.135,
+   "proto": "vless",
+   "engine": "xray",
+   "history_ok": 30
   },
   {
    "name": "vless-1855695722",
@@ -73,10 +72,10 @@
    "port": 443,
    "exit_ip": "185.95.231.156",
    "ip_src": "echo",
-   "latency": 0.008,
+   "latency": 0.007,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 155
+   "history_ok": 158
   },
   {
    "name": "🇬🇧GB-82.38.31.162-0255",
@@ -84,10 +83,32 @@
    "port": 443,
    "exit_ip": "193.29.139.221",
    "ip_src": "echo",
-   "latency": 0.104,
+   "latency": 0.125,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 174
+   "history_ok": 177
+  },
+  {
+   "name": "🇩🇪[www.v2nodes.com] ss-DE-1622...",
+   "host": "47.254.170.95",
+   "port": 443,
+   "exit_ip": "163.123.193.24",
+   "ip_src": "echo",
+   "latency": 0.093,
+   "proto": "shadowsocks",
+   "engine": "xray",
+   "history_ok": 27
+  },
+  {
+   "name": "🆔vpnbaz 🔒 VL-WS-N/A ❔ XX 91ms",
+   "host": "fr-free.fastestrelay.com",
+   "port": 443,
+   "exit_ip": "167.17.70.66",
+   "ip_src": "echo",
+   "latency": 0.096,
+   "proto": "vless",
+   "engine": "xray",
+   "history_ok": 27
   },
   {
    "name": "🇺🇸US-198.98.53.130-0306",
@@ -95,41 +116,19 @@
    "port": 443,
    "exit_ip": "198.98.53.130",
    "ip_src": "echo",
-   "latency": 0.016,
+   "latency": 0.014,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 173
+   "history_ok": 176
   },
   {
-   "name": "🇪🇬EG-38.54.59.102-0276",
-   "host": "38.54.59.102",
+   "name": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 85ms",
+   "host": "164.37.224.238",
    "port": 443,
-   "exit_ip": "38.54.59.102",
+   "exit_ip": "9.247.54.48",
    "ip_src": "echo",
-   "latency": 0.17,
-   "proto": "shadowsocks",
-   "engine": "xray",
-   "history_ok": 36
-  },
-  {
-   "name": "🇵🇱[openproxylist.com] vless-PL",
-   "host": "94.183.234.245",
-   "port": 443,
-   "exit_ip": "146.70.85.170",
-   "ip_src": "echo",
-   "latency": 0.114,
+   "latency": 0.32,
    "proto": "vless",
-   "engine": "xray",
-   "history_ok": 76
-  },
-  {
-   "name": "🇩🇪[www.v2nodes.com] ss-DE-1624... #1",
-   "host": "47.254.170.95",
-   "port": 443,
-   "exit_ip": "163.123.193.24",
-   "ip_src": "echo",
-   "latency": 0.124,
-   "proto": "shadowsocks",
    "engine": "xray",
    "history_ok": 24
   }
