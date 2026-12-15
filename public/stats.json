@@ -1,26 +1,27 @@
 {
- "updated": "2026-12-14 14:27:19 UTC",
- "scraped": 12224,
- "parsed": 8614,
+ "updated": "2026-12-15 14:13:39 UTC",
+ "scraped": 12250,
+ "parsed": 8583,
  "protocols": {
-  "shadowsocks": 1970,
-  "vmess": 5141,
+  "shadowsocks": 1964,
+  "vmess": 5150,
+  "trojan": 667,
   "shadowsocksr": 62,
-  "trojan": 662,
-  "hysteria2": 63,
-  "vless": 716
+  "hysteria2": 64,
+  "vless": 675,
+  "tuic": 1
  },
  "alive": 166,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 2465,
+ "exit_ip_fallback_dns": 2419,
  "unique_ip": true,
- "ip_duplicates_removed": 54,
+ "ip_duplicates_removed": 58,
  "latency_max": 1.5,
- "latency_dropped": 1,
- "subnet_duplicates_removed": 41,
+ "latency_dropped": 2,
+ "subnet_duplicates_removed": 45,
  "max_per_subnet": 2,
  "published": 166,
- "avg_latency": 0.138,
+ "avg_latency": 0.162,
  "best": [
   {
    "name": "🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞",
@@ -28,65 +29,54 @@
    "port": 443,
    "exit_ip": "45.144.112.55",
    "ip_src": "echo",
-   "latency": 0.049,
+   "latency": 0.063,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 71
+   "history_ok": 74
   },
   {
-   "name": "🆔vpnbaz 🔒 VL-WS-N/A ❔ XX 146ms",
+   "name": "🆔vpnbaz 🔒 VL-WS-N/A ❔ XX 127ms",
    "host": "191.217.215.228",
    "port": 2096,
    "exit_ip": "185.125.50.21",
    "ip_src": "echo",
-   "latency": 0.13,
+   "latency": 0.154,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 57
+   "history_ok": 60
   },
   {
-   "name": "🆔vpnserverrr 🔒 VL-TCP- ❔ XX 160ms",
-   "host": "193.233.199.233",
-   "port": 8443,
-   "exit_ip": "193.233.199.233",
+   "name": "🇳🇱NL-108.181.124.226-0125",
+   "host": "108.181.124.226",
+   "port": 443,
+   "exit_ip": "108.181.59.57",
    "ip_src": "echo",
-   "latency": 0.159,
-   "proto": "vless",
+   "latency": 0.157,
+   "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 27
+   "history_ok": 26
   },
   {
-   "name": "🇪🇸ES-108.181.121.170-0218",
+   "name": "🇪🇸ES-108.181.121.170-0224",
    "host": "108.181.121.170",
    "port": 443,
    "exit_ip": "108.181.70.23",
    "ip_src": "echo",
-   "latency": 0.175,
+   "latency": 0.176,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 87
+   "history_ok": 90
   },
   {
-   "name": "🔰 @prrofile_purple (تلگرام)",
-   "host": "45.145.56.45",
-   "port": 443,
-   "exit_ip": "45.145.56.78",
+   "name": "🆔vpnserverrr 🔒 VL-TCP- ❔ XX 148ms",
+   "host": "193.233.199.233",
+   "port": 8443,
+   "exit_ip": "193.233.199.233",
    "ip_src": "echo",
-   "latency": 0.139,
+   "latency": 0.179,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 32
-  },
-  {
-   "name": "JP 🇯🇵 | @Raydikalx | 50EB39",
-   "host": "172.111.146.64",
-   "port": 80,
-   "exit_ip": "172.111.146.64",
-   "ip_src": "echo",
-   "latency": 0.127,
-   "proto": "vmess",
-   "engine": "xray",
-   "history_ok": 42
+   "history_ok": 30
   },
   {
    "name": "vless-1855695735",
@@ -94,43 +84,54 @@
    "port": 443,
    "exit_ip": "185.95.231.156",
    "ip_src": "echo",
-   "latency": 0.042,
+   "latency": 0.063,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 203
+   "history_ok": 206
   },
   {
-   "name": "爱沙尼亚+V2CROSS.COM",
-   "host": "196.196.148.227",
+   "name": "@OutlineReleasedKey #7",
+   "host": "66.90.116.144",
    "port": 443,
-   "exit_ip": "206.168.215.180",
+   "exit_ip": "66.90.116.144",
    "ip_src": "echo",
-   "latency": 0.158,
-   "proto": "vless",
-   "engine": "xray",
-   "history_ok": 33
+   "latency": 0.172,
+   "proto": "hysteria2",
+   "engine": "singbox",
+   "history_ok": 24
   },
   {
-   "name": "🇬🇧GB-82.38.31.162-0227",
+   "name": "JP 🇯🇵 | @Raydikalx | 50EB39",
+   "host": "172.111.146.64",
+   "port": 80,
+   "exit_ip": "172.111.146.64",
+   "ip_src": "echo",
+   "latency": 0.175,
+   "proto": "vmess",
+   "engine": "xray",
+   "history_ok": 45
+  },
+  {
+   "name": "🆔vpnserverrr 🔒 VL-TCP- ❔ XX 194ms",
+   "host": "31.56.18.99",
+   "port": 443,
+   "exit_ip": "31.56.18.99",
+   "ip_src": "echo",
+   "latency": 0.23,
+   "proto": "vless",
+   "engine": "xray",
+   "history_ok": 75
+  },
+  {
+   "name": "🇬🇧GB-82.38.31.162-0228",
    "host": "82.38.31.162",
    "port": 443,
    "exit_ip": "193.29.139.221",
    "ip_src": "echo",
-   "latency": 0.126,
+   "latency": 0.335,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 219
-  },
-  {
-   "name": "🇳🇱NL-108.181.124.226-0193",
-   "host": "108.181.124.226",
-   "port": 443,
-   "exit_ip": "108.181.59.57",
-   "ip_src": "echo",
-   "latency": 0.124,
-   "proto": "shadowsocks",
-   "engine": "xray",
-   "history_ok": 23
+   "history_ok": 222
   }
  ]
 }
