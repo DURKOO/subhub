@@ -1,37 +1,59 @@
 {
- "updated": "2026-12-17 22:23:20 UTC",
- "scraped": 13219,
- "parsed": 9258,
+ "updated": "2026-12-18 13:06:22 UTC",
+ "scraped": 13315,
+ "parsed": 9357,
  "protocols": {
-  "shadowsocks": 2119,
-  "vmess": 5733,
-  "trojan": 659,
-  "shadowsocksr": 62,
-  "hysteria2": 59,
-  "vless": 626
+  "shadowsocks": 2131,
+  "trojan": 655,
+  "vmess": 5846,
+  "shadowsocksr": 88,
+  "hysteria2": 57,
+  "vless": 580
  },
- "alive": 387,
+ "alive": 406,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 2533,
+ "exit_ip_fallback_dns": 2511,
  "unique_ip": true,
- "ip_duplicates_removed": 167,
+ "ip_duplicates_removed": 195,
  "latency_max": 1.5,
  "latency_dropped": 0,
- "subnet_duplicates_removed": 208,
+ "subnet_duplicates_removed": 278,
  "max_per_subnet": 2,
- "published": 387,
- "avg_latency": 0.146,
+ "published": 406,
+ "avg_latency": 0.113,
  "best": [
   {
-   "name": "🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞",
+   "name": "[151308]",
    "host": "45.144.112.55",
    "port": 443,
    "exit_ip": "45.144.112.55",
    "ip_src": "echo",
-   "latency": 0.072,
+   "latency": 0.034,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 83
+   "history_ok": 39
+  },
+  {
+   "name": "🇳🇱NL-108.181.124.226-5298",
+   "host": "108.181.124.226",
+   "port": 443,
+   "exit_ip": "108.181.59.57",
+   "ip_src": "echo",
+   "latency": 0.114,
+   "proto": "shadowsocks",
+   "engine": "xray",
+   "history_ok": 41
+  },
+  {
+   "name": "🇳🇱NL-108.181.122.170-0194",
+   "host": "108.181.122.170",
+   "port": 443,
+   "exit_ip": "108.181.58.239",
+   "ip_src": "echo",
+   "latency": 0.127,
+   "proto": "shadowsocks",
+   "engine": "xray",
+   "history_ok": 30
   },
   {
    "name": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 109ms",
@@ -39,32 +61,32 @@
    "port": 2096,
    "exit_ip": "185.125.50.21",
    "ip_src": "echo",
-   "latency": 0.149,
+   "latency": 0.131,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 72
+   "history_ok": 75
   },
   {
-   "name": "🇳🇱NL-108.181.122.170-0150",
-   "host": "108.181.122.170",
+   "name": "@OutlineReleasedKey #3",
+   "host": "31.58.118.183",
    "port": 443,
-   "exit_ip": "108.181.58.239",
+   "exit_ip": "217.60.94.247",
    "ip_src": "echo",
-   "latency": 0.164,
-   "proto": "shadowsocks",
-   "engine": "xray",
-   "history_ok": 27
+   "latency": 0.114,
+   "proto": "hysteria2",
+   "engine": "singbox",
+   "history_ok": 26
   },
   {
-   "name": "🇪🇸ES-108.181.121.170-0258",
-   "host": "108.181.121.170",
+   "name": "🇬🇧GB-66.163.117.245-0511",
+   "host": "66.163.117.245",
    "port": 443,
-   "exit_ip": "108.181.70.23",
+   "exit_ip": "66.163.117.141",
    "ip_src": "echo",
-   "latency": 0.18,
+   "latency": 0.166,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 102
+   "history_ok": 30
   },
   {
    "name": "@OutlineReleasedKey #7",
@@ -72,65 +94,43 @@
    "port": 443,
    "exit_ip": "66.90.116.144",
    "ip_src": "echo",
-   "latency": 0.184,
+   "latency": 0.215,
    "proto": "hysteria2",
    "engine": "singbox",
-   "history_ok": 33
+   "history_ok": 36
   },
   {
-   "name": "🇬🇧GB-66.163.117.245-0471",
-   "host": "66.163.117.245",
-   "port": 443,
-   "exit_ip": "66.163.117.141",
-   "ip_src": "echo",
-   "latency": 0.257,
-   "proto": "shadowsocks",
-   "engine": "xray",
-   "history_ok": 27
-  },
-  {
-   "name": "🇳🇱NL-108.181.124.226-0132",
-   "host": "108.181.124.226",
-   "port": 443,
-   "exit_ip": "108.181.59.57",
-   "ip_src": "echo",
-   "latency": 0.26,
-   "proto": "shadowsocks",
-   "engine": "xray",
-   "history_ok": 38
-  },
-  {
-   "name": "vless-1855695722",
+   "name": "vless-1855695735",
    "host": "185.95.231.156",
    "port": 443,
    "exit_ip": "185.95.231.156",
    "ip_src": "echo",
-   "latency": 0.061,
+   "latency": 0.032,
    "proto": "vless",
    "engine": "xray",
-   "history_ok": 215
+   "history_ok": 221
   },
   {
-   "name": "🆔soskeynet 🔒 VL-GRPC-N/A 🇩🇪 DE 102ms",
-   "host": "45.145.56.45",
+   "name": "🇪🇸ES-108.181.121.170-0304",
+   "host": "108.181.121.170",
    "port": 443,
-   "exit_ip": "45.145.56.78",
+   "exit_ip": "108.181.70.23",
    "ip_src": "echo",
-   "latency": 0.182,
-   "proto": "vless",
+   "latency": 0.299,
+   "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 42
+   "history_ok": 105
   },
   {
-   "name": "🇬🇧GB-82.38.31.162-0263",
+   "name": "🇬🇧GB-82.38.31.162-0284",
    "host": "82.38.31.162",
    "port": 443,
    "exit_ip": "193.29.139.221",
    "ip_src": "echo",
-   "latency": 0.246,
+   "latency": 0.168,
    "proto": "shadowsocks",
    "engine": "xray",
-   "history_ok": 234
+   "history_ok": 237
   }
  ]
 }
