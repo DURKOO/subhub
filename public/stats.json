@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25 06:18:41 UTC",
- "scraped": 13992,
- "parsed": 10688,
+ "updated": "2026-12-25 14:02:32 UTC",
+ "scraped": 14421,
+ "parsed": 10702,
  "protocols": {
-  "shadowsocks": 2207,
-  "trojan": 689,
-  "vmess": 6973,
+  "shadowsocks": 2200,
+  "vmess": 7037,
+  "trojan": 677,
   "shadowsocksr": 87,
-  "hysteria2": 54,
-  "vless": 678
+  "hysteria2": 55,
+  "vless": 646
  },
  "alive": 1,
  "unprobed_skipped": 0,
@@ -20,7 +20,7 @@
  "subnet_duplicates_removed": 0,
  "max_per_subnet": 2,
  "published": 1,
- "avg_latency": 0.232,
+ "avg_latency": 0.215,
  "best": [
   {
    "name": "@OutlineReleasedKey #3",
@@ -28,10 +28,10 @@
    "port": 443,
    "exit_ip": "66.90.116.144",
    "ip_src": "echo",
-   "latency": 0.232,
+   "latency": 0.215,
    "proto": "hysteria2",
    "engine": "singbox",
-   "history_ok": 93
+   "history_ok": 96
   }
  ]
 }
