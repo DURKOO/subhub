@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27 22:23:59 UTC",
- "scraped": 6828,
- "parsed": 4549,
+ "updated": "2026-12-28 06:47:06 UTC",
+ "scraped": 6978,
+ "parsed": 4673,
  "protocols": {
-  "shadowsocks": 869,
-  "vmess": 2547,
+  "shadowsocks": 893,
+  "vmess": 2692,
   "trojan": 280,
   "shadowsocksr": 58,
-  "hysteria2": 54,
-  "vless": 741
+  "hysteria2": 59,
+  "vless": 691
  },
  "alive": 1,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 0,
+ "exit_ip_fallback_dns": 1,
  "unique_ip": true,
  "ip_duplicates_removed": 0,
  "latency_max": 1.5,
@@ -20,7 +20,7 @@
  "subnet_duplicates_removed": 0,
  "max_per_subnet": 2,
  "published": 1,
- "avg_latency": 0.433,
+ "avg_latency": 0.138,
  "best": [
   {
    "name": "🇫🇷FR-🚀@VPNine1",
@@ -28,10 +28,10 @@
    "port": 22000,
    "exit_ip": "62.210.124.146",
    "ip_src": "echo",
-   "latency": 0.433,
+   "latency": 0.138,
    "proto": "hysteria2",
    "engine": "singbox",
-   "history_ok": 18
+   "history_ok": 21
   }
  ]
 }
