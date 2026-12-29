@@ -1,1 +1,2 @@
 hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#hysteria2-62.210.124.146-22000-0
+hysteria2://eb2c21bf-ac84-442e-8869-c0f208ef9a4c@135.126.18.11:8443?insecure=1&sni=fr.static-s3.org#hysteria2-135.126.18.11-8443-1

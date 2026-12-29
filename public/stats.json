@@ -1,37 +1,48 @@
 {
- "updated": "2026-12-28 06:47:06 UTC",
- "scraped": 6978,
- "parsed": 4673,
+ "updated": "2026-12-29 07:20:45 UTC",
+ "scraped": 9605,
+ "parsed": 6768,
  "protocols": {
-  "shadowsocks": 893,
-  "vmess": 2692,
-  "trojan": 280,
-  "shadowsocksr": 58,
-  "hysteria2": 59,
-  "vless": 691
+  "shadowsocks": 2182,
+  "vmess": 3234,
+  "trojan": 416,
+  "shadowsocksr": 87,
+  "hysteria2": 68,
+  "vless": 781
  },
- "alive": 1,
+ "alive": 2,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 1,
+ "exit_ip_fallback_dns": 4,
  "unique_ip": true,
  "ip_duplicates_removed": 0,
  "latency_max": 1.5,
  "latency_dropped": 0,
  "subnet_duplicates_removed": 0,
  "max_per_subnet": 2,
- "published": 1,
- "avg_latency": 0.138,
+ "published": 2,
+ "avg_latency": 0.113,
  "best": [
   {
-   "name": "🇫🇷FR-🚀@VPNine1",
+   "name": "⛸️38@ConfigV2RayNG",
    "host": "62.210.124.146",
    "port": 22000,
    "exit_ip": "62.210.124.146",
    "ip_src": "echo",
-   "latency": 0.138,
+   "latency": 0.127,
    "proto": "hysteria2",
    "engine": "singbox",
-   "history_ok": 21
+   "history_ok": 24
+  },
+  {
+   "name": "🇫🇷 法国 | FRA #2",
+   "host": "135.126.18.11",
+   "port": 8443,
+   "exit_ip": "135.126.18.11",
+   "ip_src": "echo",
+   "latency": 0.1,
+   "proto": "hysteria2",
+   "engine": "singbox",
+   "history_ok": 3
   }
  ]
 }
