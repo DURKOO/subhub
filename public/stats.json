@@ -1,48 +1,37 @@
 {
- "updated": "2026-12-29 07:20:45 UTC",
- "scraped": 9605,
- "parsed": 6768,
+ "updated": "2026-12-29 20:05:26 UTC",
+ "scraped": 9688,
+ "parsed": 6780,
  "protocols": {
-  "shadowsocks": 2182,
-  "vmess": 3234,
+  "shadowsocks": 2195,
+  "vmess": 3292,
   "trojan": 416,
-  "shadowsocksr": 87,
-  "hysteria2": 68,
-  "vless": 781
+  "shadowsocksr": 61,
+  "hysteria2": 66,
+  "vless": 750
  },
- "alive": 2,
+ "alive": 1,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 4,
+ "exit_ip_fallback_dns": 6,
  "unique_ip": true,
  "ip_duplicates_removed": 0,
  "latency_max": 1.5,
  "latency_dropped": 0,
  "subnet_duplicates_removed": 0,
  "max_per_subnet": 2,
- "published": 2,
- "avg_latency": 0.113,
+ "published": 1,
+ "avg_latency": 0.1,
  "best": [
   {
-   "name": "⛸️38@ConfigV2RayNG",
+   "name": "🎅35@oneclickvpnkeys",
    "host": "62.210.124.146",
    "port": 22000,
    "exit_ip": "62.210.124.146",
    "ip_src": "echo",
-   "latency": 0.127,
-   "proto": "hysteria2",
-   "engine": "singbox",
-   "history_ok": 24
-  },
-  {
-   "name": "🇫🇷 法国 | FRA #2",
-   "host": "135.126.18.11",
-   "port": 8443,
-   "exit_ip": "135.126.18.11",
-   "ip_src": "echo",
    "latency": 0.1,
    "proto": "hysteria2",
    "engine": "singbox",
-   "history_ok": 3
+   "history_ok": 27
   }
  ]
 }
