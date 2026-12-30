@@ -1,1 +1,2 @@
 hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#hysteria2-62.210.124.146-22000-0
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&sni=vkvd127.mycdn.me&obfs=salamander&obfs-password=HysteriaHowdy#hysteria2-51.15.19.206-8443-1
