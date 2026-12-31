@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-30 23:51:53 UTC",
- "scraped": 9779,
- "parsed": 6955,
+ "updated": "2026-12-31 06:35:06 UTC",
+ "scraped": 9719,
+ "parsed": 6938,
  "protocols": {
-  "shadowsocks": 2184,
-  "vmess": 3457,
-  "trojan": 429,
+  "shadowsocks": 2182,
+  "vmess": 3477,
+  "trojan": 432,
   "shadowsocksr": 87,
-  "hysteria2": 68,
-  "vless": 730
+  "hysteria2": 63,
+  "vless": 697
  },
- "alive": 2,
+ "alive": 1,
  "unprobed_skipped": 0,
- "exit_ip_fallback_dns": 4,
+ "exit_ip_fallback_dns": 3,
  "unique_ip": true,
  "ip_duplicates_removed": 0,
  "latency_max": 1.5,
  "latency_dropped": 0,
  "subnet_duplicates_removed": 0,
  "max_per_subnet": 2,
- "published": 2,
- "avg_latency": 0.152,
+ "published": 1,
+ "avg_latency": 0.128,
  "best": [
   {
    "name": "🎅35@oneclickvpnkeys",
@@ -28,21 +28,10 @@
    "port": 22000,
    "exit_ip": "62.210.124.146",
    "ip_src": "echo",
-   "latency": 0.16,
+   "latency": 0.128,
    "proto": "hysteria2",
    "engine": "singbox",
-   "history_ok": 33
-  },
-  {
-   "name": "❓Other_1|2.2MB/s",
-   "host": "51.15.19.206",
-   "port": 8443,
-   "exit_ip": "51.15.19.206",
-   "ip_src": "echo",
-   "latency": 0.144,
-   "proto": "hysteria2",
-   "engine": "singbox",
-   "history_ok": 6
+   "history_ok": 36
   }
  ]
 }
